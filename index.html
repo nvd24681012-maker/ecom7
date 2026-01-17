@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RdoCart | Premium Store</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#1a1a2e;
+    color:#fff;
+}
+
+/* ===== HEADER ===== */
+header{
+    border-bottom:2px solid #00d4ff;
+    box-shadow:0 0 20px #00d4ff;
+}
+
+.navbar{
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#00d4ff;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+.navbar a{
+    text-decoration:none;
+    color:#fff;
+    font-weight:500;
+    transition:.3s;
+}
+
+.navbar a:hover{
+    color:#00d4ff;
+}
+
+/* ===== HERO ===== */
+.hero{
+    max-width:1200px;
+    margin:auto;
+    padding:80px 20px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.hero h1{
+    font-size:48px;
+    line-height:1.2;
+}
+
+.hero span{
+    color:#00d4ff;
+}
+
+.hero p{
+    margin:20px 0;
+    color:#ccc;
+}
+
+.hero button{
+    padding:14px 35px;
+    border-radius:40px;
+    border:2px solid #00d4ff;
+    background:transparent;
+    color:#fff;
+    font-size:16px;
+    cursor:pointer;
+    position:relative;
+    overflow:hidden;
+}
+
+.hero button::before{
+    content:'';
+    position:absolute;
+    inset:0;
+    background:linear-gradient(#1a1a2e,#00d4ff,#1a1a2e);
+    top:-100%;
+    transition:.5s;
+    z-index:-1;
+}
+
+.hero button:hover::before{
+    top:0;
+}
+
+.hero-img{
+    height:350px;
+    border:2px solid #00d4ff;
+    border-radius:20px;
+    box-shadow:0 0 25px #00d4ff;
+    background:linear-gradient(135deg,#00d4ff,#1a1a2e);
+}
+
+/* ===== PRODUCTS ===== */
+.products{
+    max-width:1200px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+.products h2{
+    text-align:center;
+    font-size:36px;
+    margin-bottom:40px;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:35px;
+    margin-bottom:35px; /* vertical gap between rows */
+}
+
+.card{
+    border:2px solid #00d4ff;
+    border-radius:20px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 0 20px rgba(0,212,255,0.3);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px #00d4ff;
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    border-radius:15px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:15px 0 10px;
+}
+
+.card p{
+    color:#ccc;
+    font-size:14px;
+}
+
+.price{
+    margin:10px 0;
+    font-size:20px;
+    color:#00d4ff;
+}
+
+.card button{
+    margin-top:10px;
+    padding:10px 25px;
+    border-radius:30px;
+    border:2px solid #00d4ff;
+    background:transparent;
+    color:#fff;
+    cursor:pointer;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    margin-top:60px;
+    border-top:2px solid #00d4ff;
+    padding:20px;
+    text-align:center;
+    font-size:14px;
+}
+
+footer a{
+    color:#00d4ff;
+    text-decoration:none;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){
+    .hero{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="navbar">
+        <div class="logo">RdoCart</div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">Offers</a></li>
+            <li><a href="#">Account</a></li>
+        </ul>
+    </div>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Upgrade Your <span>Style</span><br>With Premium Products</h1>
+        <p>Experience futuristic shopping with neon design and smooth performance.</p>
+        <button>Shop Now</button>
+    </div>
+    <div class="hero-img"></div>
+</section>
+
+<section class="products">
+<h2>Featured Products</h2>
+
+<!-- ROW 1 -->
+<div class="product-grid">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=600">
+        <h3>Smart Headphones</h3>
+        <p>High bass, noise cancellation</p>
+        <div class="price">₹3,999</div>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600">
+        <h3>Smart Watch</h3>
+        <p>Track fitness & style</p>
+        <div class="price">₹2,499</div>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600">
+        <h3>Gaming Laptop</h3>
+        <p>High performance machine</p>
+        <div class="price">₹89,999</div>
+        <button>Add to Cart</button>
+    </div>
+</div>
+
+<!-- ROW 2 -->
+<div class="product-grid">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600">
+        <h3>DSLR Camera</h3>
+        <p>Professional photography</p>
+        <div class="price">₹45,999</div>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=600">
+        <h3>Wireless Earbuds</h3>
+        <p>Crystal clear sound</p>
+        <div class="price">₹1,999</div>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600">
+        <h3>Bluetooth Speaker</h3>
+        <p>Deep bass output</p>
+        <div class="price">₹3,499</div>
+        <button>Add to Cart</button>
+    </div>
+</div>
+
+<!-- ROW 3 -->
+<div class="product-grid">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600">
+        <h3>Smart Phone</h3>
+        <p>Fast & powerful</p>
+        <div class="price">₹19,999</div>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?w=600">
+        <h3>Tablet Pro</h3>
+        <p>Work & entertainment</p>
+        <div class="price">₹29,999</div>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=600">
+        <h3>Fitness Band</h3>
+        <p>Health tracking</p>
+        <div class="price">₹1,499</div>
+        <button>Add to Cart</button>
+    </div>
+</div>
+
+</section>
+
+<footer>
+    <p>Made with ❤️ by <a href="#">CodeZenithAI</a></p>
+</footer>
+
+</body>
+</html>
